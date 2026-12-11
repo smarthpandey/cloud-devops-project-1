@@ -1,0 +1,9 @@
+{
+  "name": "cloud-devops-webapp",
+  "version": "1.0.0",
+  "description": "AWS Nginx deployment project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
